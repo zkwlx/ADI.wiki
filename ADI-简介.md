@@ -12,7 +12,7 @@
 
   <td>
   <a href="https://zkwlx.github.io/ADI/docs/adi_对象分配.html">
-  <img alt="对象分配与释放的样例" src="docs/对象分配与释放.png"  />
+  <img alt="对象分配与释放的样例" src="https://zkwlx.github.io/ADI/docs/对象分配与释放.png"  />
     <p/>对象分配图表 点击体验
   </a>
 
@@ -20,14 +20,14 @@
 
   <td>
   <a href="https://zkwlx.github.io/ADI/docs/adi_线程竞争.html">
-  <img alt="多线程竞争样例" src="docs/多线程竞争.png" />
+  <img alt="多线程竞争样例" src="https://zkwlx.github.io/ADI/docs/多线程竞争.png" />
     <p/>线程竞争图表 点击体验
   </a>
   </td>
 
   <td>
   <a href="https://github.com/zkwlx/ADI/blob/master/docs/adi_screenshot.png">
-  <img alt="APP 集成样例截图" src="docs/adi_screenshot.png" />
+  <img alt="APP 集成样例截图" src="https://zkwlx.github.io/ADI/docs/adi_screenshot.png" />
     <p/>ADI 控制窗
   </a>
   </td>
@@ -85,7 +85,7 @@ ADIFloatManager.showADIFloat(activity)
 ```
 控制窗的使用方法情参考图解
 
-<img width="300" height="232" alt="控制窗图解" src="docs/adi_float.png" />
+<img width="300" height="232" alt="控制窗图解" src="https://zkwlx.github.io/ADI/docs/adi_float.png" />
 
 ### 解析 Log 文件并生成图表
 采集的内容存放在 `Context.getExternalCacheDir()`/ADI 目录下，例如
@@ -111,7 +111,7 @@ adi-analyzer 会创建 .html 结尾的图表文件，之后会自动启动浏览
 
 ADI 会为对象事件的 Log 生成两个图表：对象分配数量图表和对象分配大小图表。下面用对象分配数量图表介绍下图表的使用方式。
 <a href="https://zkwlx.github.io/ADI/docs/adi_对象分配.html">
- <img alt="图表图解" src="docs/对象分配图表图解.png" />
+ <img alt="图表图解" src="https://zkwlx.github.io/ADI/docs/对象分配图表图解.png" />
  <p/>点击体验
 </a>
 
@@ -122,7 +122,7 @@ ADI 会为对象事件的 Log 生成两个图表：对象分配数量图表和�
 
 多线程竞争图表的 Y 轴是发生竞争的线程名字，X 轴是时间，具体说明请看图解。
 <a href="https://zkwlx.github.io/ADI/docs/adi_线程竞争.html">
- <img alt="图表图解" src="docs/线程竞争图表图解.png" />
+ <img alt="图表图解" src="https://zkwlx.github.io/ADI/docs/线程竞争图表图解.png" />
  <p/>点击体验
 </a>
 
